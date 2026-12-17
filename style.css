@@ -1,0 +1,49 @@
+
+body {
+    background-color: rgb(189, 189, 189);
+    color: rgb(25, 25, 25);
+    font-family: 'Times New Roman', serif;
+    font-size: 21px;
+}
+
+h2 {
+    font-size: 64px;
+    line-height: 1;
+    letter-spacing: -2px;
+    margin-bottom: 20px;
+}
+
+h3 {
+    font-size: 21px;
+}
+
+p {
+    max-width: 700px;
+}
+
+a {
+    color: rgb(61, 84, 22);
+}
+
+a:hover {
+    color: black;
+}
+
+.container {
+    max-width: 1000px;
+}
+
+.intro {
+    font-size: 30px;
+    line-height: 1.35;
+    max-width: 900px;
+}
+
+.note {
+    font-size: 17px;
+    margin-top: 10px;
+}
+
+canvas {
+    max-width: 100%;
+}

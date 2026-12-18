@@ -44,4 +44,17 @@ $(document).ready(function () {
         songsChart.update();
     });
 
+    // HIS STORY
+    // when you click a year, show the story for that year
+    $('.years button').click(function () {
+        // data-year in the html is the same as the id of the story
+        let year = $(this).data('year');
+
+        $('.years button').removeClass('active');
+        $(this).addClass('active');
+
+        $('.story').hide();
+        $('#' + year).fadeIn();
+    });
+    
 });

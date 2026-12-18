@@ -63,6 +63,46 @@
             through Discord and posted his songs on SoundCloud. Since then his sound has moved closer to emo and indie
             rock, with honest lyrics about his own life.</p>
     </div>
+        <!-- BEFORE AND AFTER HIS LABEL -->
+    <div class="container pb-5">
+        <h2>The Risk That Paid Off</h2>
+                <p>Leaving a major label can end a career. For glaive, it may have started a new one. He walked away from Interscope
+            in 2024 and has released three albums since. Across six of his main releases, those three hold only 21% of
+            the all time streams. Look at a single day, though, and they jump to 50.4%. The music he made on his own is
+            now played just as much as the music that made him known.</p>
+        <div>
+            <canvas id="labelChart" role="img" aria-label="Bar chart. With Interscope he has 79 percent of all time streams and 49.6 percent of streams in one day. After leaving he has 21 percent of all time streams and 50.4 percent of streams in one day."></canvas>
+        </div>
+        <p class="note">With Interscope: then i'll be happy, old dog, new tricks and i care so much that i dont care at all. After
+            leaving: May It Never Falter, Y'all and God Save The Three. Spotify streams from Kworb, December 11, 2026.</p>
+
+        <script>
+            const ctxLabel = document.getElementById('labelChart');
+
+            new Chart(ctxLabel, {
+                type: 'bar',
+                data: {
+                    labels: ['all time', 'in one day'],
+                    datasets: [{
+                        label: '% with Interscope',
+                        data: [79, 49.6],
+                        backgroundColor: 'rgb(25, 25, 25)'
+                    }, {
+                        label: '% after leaving',
+                        data: [21, 50.4],
+                        backgroundColor: 'rgb(61, 84, 22)'
+                    }]
+                },
+                options: {
+                    scales: {
+                        y: {
+                            beginAtZero: true
+                        }
+                    }
+                }
+            });
+        </script>
+    </div>
         <!-- TOP ALBUMS -->
     <div class="container pb-5">
         <h2>The Albums People Come Back To</h2>

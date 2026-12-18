@@ -1,4 +1,4 @@
-// This file has my jQuery code
+
 
 $(document).ready(function () {
 
@@ -7,7 +7,7 @@ $(document).ready(function () {
         $('#albumSwitch button').removeClass('active');
         $(this).addClass('active');
 
-        // put the new names and numbers in the chart
+        
         if ($(this).data('show') == 'daily') {
             albumsChart.data.labels = ['i care so much...', "Y'all", 'God Save The Three', 'May It Never Falter', "then i'll be happy", 'old dog, new tricks'];
             albumsChart.data.datasets[0].data = [91.6, 62.4, 55.0, 26.0, 25.4, 24.3];

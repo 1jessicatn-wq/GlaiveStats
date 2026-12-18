@@ -58,8 +58,7 @@ canvas {
     height: 66vh;
 }
 
-/* object-fit cuts off the extra paper above and below the name */
-/* filter and multiply hide the paper so only the writing shows */
+
 .logo {
     width: 70vh;
     max-width: 100%;
@@ -127,7 +126,7 @@ canvas {
     margin-bottom: 30px;
 }
 
-/* ---------- PHONES ---------- */
+
 @media (max-width: 767px) {
     h2 {
         font-size: 44px;

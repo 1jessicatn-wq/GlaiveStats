@@ -64,6 +64,120 @@
             through Discord and posted his songs on SoundCloud. Since then his sound has moved closer to emo and indie
             rock, with honest lyrics about his own life.</p>
     </div>
+        <!-- TOP ALBUMS -->
+    <div class="container pb-5">
+        <h2>The Albums People Come Back To</h2>
+        <p>His 2021 and 2022 releases lead in total streams partly because they have been out longer. Daily streams tell a
+            different story. Click "right now" and his 2023 debut album moves to number one. All three albums he
+            released after leaving Interscope also pass the older records, which suggests that fans are following his new
+            music and not only his early hits.</p>
+
+        <!-- jQuery changes the chart when you click, look in script.js -->
+        <div class="switch" id="albumSwitch">
+            <button class="active" data-show="total">all time</button>
+            <button data-show="daily">right now</button>
+        </div>
+        <div>
+            <canvas id="albumsChart" role="img" aria-label="Bar chart of album streams in millions. then i'll be happy 155.1, old dog new tricks 155.0, i care so much that i dont care at all 120.8, Y'all 53.4, May It Never Falter 39.9, God Save The Three 21.4."></canvas>
+        </div>
+        <p class="note">"All time" shows millions of streams. "Right now" shows thousands of streams in one day. old
+            dog, new tricks includes the songs from all dogs go to heaven.</p>
+
+        <script>
+            const ctxAlbums = document.getElementById('albumsChart');
+
+            const albumsChart = new Chart(ctxAlbums, {
+                type: 'bar',
+                data: {
+                    labels: ["then i'll be happy", 'old dog, new tricks', 'i care so much...', "Y'all", 'May It Never Falter', 'God Save The Three'],
+                    datasets: [{
+                        label: 'million streams',
+                        data: [155.1, 155.0, 120.8, 53.4, 39.9, 21.4],
+                        backgroundColor: 'rgb(25, 25, 25)'
+                    }]
+                },
+                options: {
+                    indexAxis: 'y'
+                }
+            });
+        </script>
+    </div>
+
+    <!-- TOP SONGS -->
+    <div class="container pb-5">
+        <h2>The Song That Keeps Growing</h2>
+        <p>His breakout song astrid has 61 million streams, but the prom has now passed it. The 2023 track still gets
+            about 66,000 streams a day, three times more than the next song on the list. Newer songs like Pardon My
+            French and The Troubles are also ahead of astrid in daily streams.</p>
+
+        <div class="switch" id="songSwitch">
+            <button class="active" data-show="total">all time</button>
+            <button data-show="daily">right now</button>
+        </div>
+        <div>
+            <canvas id="songsChart" role="img" aria-label="Bar chart of song streams in millions. the prom 63.4, astrid 61.3, f*ck this town 56.6, i wanna slam my head against the wall 34.6, heather 30.3."></canvas>
+        </div>
+        <p class="note">"All time" shows millions of streams. "Right now" shows thousands of streams in one day. Songs
+            where he is a featured guest are not included.</p>
+
+        <script>
+            const ctxSongs = document.getElementById('songsChart');
+
+            const songsChart = new Chart(ctxSongs, {
+                type: 'bar',
+                data: {
+                    labels: ['the prom', 'astrid', 'f*ck this town', 'i wanna slam my head...', 'heather'],
+                    datasets: [{
+                        label: 'million streams',
+                        data: [63.4, 61.3, 56.6, 34.6, 30.3],
+                        backgroundColor: 'rgb(25, 25, 25)'
+                    }]
+                },
+                options: {
+                    scales: {
+                        y: {
+                            beginAtZero: true
+                        }
+                    }
+                }
+            });
+        </script>
+    </div>
+        <!-- WHO HE MAKES MUSIC WITH -->
+    <div class="container pb-5">
+        <div class="row align-items-center">
+            <div class="col-md-6">
+                <h2>Built on Collaboration</h2>
+                <p>Solo songs make up most of his streams, but more than a third come from working with other artists.
+                    He released a full EP with ericdoa in 2021 and an album with kurtains in 2026. His most streamed
+                    guest feature is more than life by MGK, with 84 million streams.</p>
+                <p class="note">Millions of streams on Spotify, December 11, 2026.</p>
+            </div>
+            <div class="col-md-6">
+                <canvas id="soloChart" role="img" aria-label="Doughnut chart. Solo 541 million, with other artists 184 million, as a guest 132 million."></canvas>
+            </div>
+        </div>
+
+        <script>
+            const ctxSolo = document.getElementById('soloChart');
+
+            new Chart(ctxSolo, {
+                type: 'doughnut',
+                data: {
+                    labels: ['solo', 'with other artists', 'as a guest'],
+                    datasets: [{
+                        label: 'million streams',
+                        data: [541, 184, 132],
+                        backgroundColor: [
+                            'rgb(25, 25, 25)',
+                            'rgb(61, 84, 22)',
+                            'rgb(120, 120, 120)'
+                        ]
+                    }]
+                }
+            });
+        </script>
+    </div>
 </body>
 
 

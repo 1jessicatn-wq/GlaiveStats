@@ -81,3 +81,37 @@ canvas {
     letter-spacing: -4px;
     margin: 0;
 }
+/* ---------- BUTTONS AND HIS STORY ---------- */
+/* multiply hides the white background of the drawing */
+.crest {
+    width: 100%;
+    mix-blend-mode: multiply;
+}
+
+.years button, .switch button {
+    background-color: transparent;
+    border: none;
+    border-bottom: 3px solid transparent;
+    font-size: 28px;
+    padding: 0;
+    margin: 0 18px 15px 0;
+}
+
+.years button:hover, .switch button:hover {
+    border-color: rgb(25, 25, 25);
+}
+
+.years button.active, .switch button.active {
+    color: rgb(61, 84, 22);
+    border-color: rgb(61, 84, 22);
+}
+
+.story {
+    display: none;
+    min-height: 170px;
+}
+
+/* 2020 is open when the page loads */
+#y2020 {
+    display: block;
+}
